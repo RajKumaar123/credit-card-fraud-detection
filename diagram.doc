@@ -1,0 +1,20 @@
+D:\credit-card-fraud-detection\
+│
+├── data\
+│   ├── raw\
+│   └── processed\
+│
+├── notebooks\
+│
+├── reports\
+│   ├── figures\
+│   └── results\
+│
+├── src\
+│   └── __init__.py
+│
+├── models\
+│
+├── README.md
+├── requirements.txt
+└── .gitignore
